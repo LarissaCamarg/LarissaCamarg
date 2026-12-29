@@ -14,7 +14,7 @@ Estudante de **Ciência da Computação**, atualmente no **3º semestre** e esta
 
 💜 Sobre mim
 
-- 🎓 Ciência da Computação — 2º semestre
+- 🎓 Ciência da Computação — 3º semestre
 - 💻 Estagiária desenvolvedora
 - ✨ Em constante aprendizado e aberta a novos desafios na tecnologia
 
